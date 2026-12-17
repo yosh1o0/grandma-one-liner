@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Dear, I joined the gym. The instructor said 'feel the burn,' "
-    "so I brought cookies for everyone instead."
+    "Dear, I unplugged the Wi-Fi to let it rest. It woke up fine. "
+    "Your grandfather is still buffering."
 )
 
 
